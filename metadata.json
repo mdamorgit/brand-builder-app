@@ -1,0 +1,6 @@
+{
+  "name": "Brand Builder App",
+  "description": "Visualize your product across different mediums like billboards, newspapers, and social posts while maintaining brand consistency without human figures, utilizing the Nano-Banana model.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
